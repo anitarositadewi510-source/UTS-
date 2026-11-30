@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentGo — Malang Smart Rental</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span>RentGo</span><small>Malang Smart Rental</small></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="mainNav">
+    <a href="index.html" class="active">Beranda</a>
+    <a href="#cari">Cari Kendaraan</a>
+    <a href="#tentang">Tentang kami</a>
+    <a href="#bantuan">Bantuan</a>
+    <a class="nav-outline" href="login.html">Daftar Mitra</a>
+    <a href="login.html">Masuk</a>
+    <a class="nav-login" href="login.html">Login</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="cari">
+    <div class="hero-copy">
+      <h1>Sewa Mobil &amp; Motor<br><span>Lebih Mudah, Aman dan Terlindungi</span></h1>
+      <p>Nikmati perjalanan tanpa khawatir dengan sistem pelacakan lokasi real-time 24/7 dan perlindungan pembayaran Escrow transparan.</p>
+    </div>
+    <form class="search-box" id="searchForm">
+      <div class="vehicle-tabs">
+        <button type="button" class="vehicle-tab selected" data-type="Mobil">▣ Mobil</button>
+        <button type="button" class="vehicle-tab" data-type="Motor">🏍 Motor</button>
+      </div>
+      <label>Lokasi Penjemputan Populer
+        <select required><option value="">Pilih lokasi penjemputan</option><option>Universitas Widya Gama</option><option>Malang Kota</option><option>Stasiun Malang</option></select>
+      </label>
+      <div class="two-fields">
+        <label>Mulai Sewa<input type="date" required></label>
+        <label>Selesai Sewa<input type="date" required></label>
+      </div>
+      <label>Transmisi
+        <select><option>Semua transmisi</option><option>Manual</option><option>Otomatis</option></select>
+      </label>
+      <button class="primary-btn" type="submit">⌕ &nbsp; Cari Kendaraan Sekarang</button>
+      <p class="form-note" id="searchMessage" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="benefits section-wrap" id="tentang">
+    <p class="eyebrow">MENGAPA HARUS MEMILIH RENTGO?</p>
+    <h2>Keamanan Berlapis Untuk Penyewa &amp; Mitra</h2>
+    <div class="benefit-grid">
+      <article class="benefit-card"><span class="feature-icon blue">◫</span><h3>Pelacakan GPS Real-Time</h3><p>Integrasi modul pelacakan langsung setiap 30 detik untuk memastikan keamanan fisik kendaraan selama masa sewa.</p></article>
+      <article class="benefit-card"><span class="feature-icon green">♧</span><h3>Diskon Khusus Mahasiswa</h3><p>Potongan harga langsung 10% dengan memasukkan dan memverifikasi Nomor Induk Mahasiswa / KTM aktif.</p></article>
+      <article class="benefit-card"><span class="feature-icon navy">▣</span><h3>Sistem Pembayaran Escrow</h3><p>Dana sewa ditahan aman oleh sistem dan baru disalurkan ke mitra setelah masa sewa selesai tanpa kendala.</p></article>
+      <article class="benefit-card"><span class="feature-icon blue">♙</span><h3>Verifikasi Identitas Cepat</h3><p>Proses verifikasi dokumen KTP, SIM &amp; selfie otomatis berbasis AI dalam waktu kurang dari 5 menit.</p></article>
+    </div>
+  </section>
+
+  <section class="steps-section">
+    <div class="section-wrap">
+      <p class="eyebrow">ALUR TRANSAKSI</p><h2>Cara Kerja RentGo (4 Langkah Mudah)</h2>
+      <div class="steps-grid">
+        <article><b>1</b><h3>Cari &amp; Pilih Kendaraan</h3><p>Filter spesifikasi, transmisi, dan lokasi penjemputan sesuai kebutuhan perjalanan Anda.</p></article>
+        <article><b>2</b><h3>Verifikasi &amp; Bayar via Escrow</h3><p>Unggah e-KYC (KTP/SIM/KTM) dan lakukan pembayaran QRIS, VA, atau E-Wallet yang ditahan aman di Escrow.</p></article>
+        <article><b>3</b><h3>Ambil Unit di Titik Temu</h3><p>Lakukan checklist kondisi fisik awal 4 sisi, odometer, dan BBM bersama mitra menggunakan kode OTP.</p></article>
+        <article><b class="green-step">4</b><h3>Nikmati Perjalanan</h3><p>Berkendara tenang didukung fitur geofencing &amp; GPS aktif 24/7. Deposit 100% kembali saat selesai.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="locations">
+    <div class="section-wrap">
+      <p class="eyebrow align-left">KLATER &amp; TRANSPORTASI</p><h2 class="align-left">Titik Temu Populer</h2>
+      <div class="location-grid">
+        <a class="location-card" href="login.html"><strong>Universitas Widya Gama</strong><span>Universitas Widya Gama <small>Jl. Borobudur, Lowokwaru</small></span></a>
+        <a class="location-card" href="login.html"><strong>Universitas Widya Gama</strong><span>Universitas Widya Gama <small>Jl. Borobudur, Lowokwaru</small></span></a>
+        <a class="location-card" href="login.html"><strong>Universitas Widya Gama</strong><span>Universitas Widya Gama <small>Jl. Borobudur, Lowokwaru</small></span></a>
+        <a class="location-card" href="login.html"><strong>Universitas Widya Gama</strong><span>Universitas Widya Gama <small>Jl. Borobudur, Lowokwaru</small></span></a>
+        <a class="location-card" href="login.html"><strong>Universitas Widya Gama</strong><span>Universitas Widya Gama <small>Jl. Borobudur, Lowokwaru</small></span></a>
+        <a class="location-card" href="login.html"><strong>Universitas Widya Gama</strong><span>Universitas Widya Gama <small>Jl. Borobudur, Lowokwaru</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="social-proof section-wrap" id="bantuan">
+    <div class="partner-banner"><div><h2>Punya Kendaraan Jarang Dipakai? Jadikan Sumber Penghasilan!</h2><p>Bergabunglah menjadi mitra RentGo dan dapatkan perlindungan keamanan unit penuh dengan sistem GPS pintar, geofencing otomatis, dan verifikasi penyewa ketat.</p></div><a class="green-btn" href="login.html">Daftar Mitra Sekarang!</a></div>
+    <div class="reviews-faq">
+      <div><p class="eyebrow align-left">Ulasan Pengguna</p><h2 class="align-left">Dipercaya Pelanggan &amp; Mitra</h2>
+        <article class="review"><b class="avatar">MI</b><div><strong>Misshely Irawan</strong><small>Mitra Penyewa &amp; Unit</small><p>"Tenang banget sewa mobil di RentGo karena ada GPS real-time dan batas geofence Malang-Batu. Kita juga bisa lihat Rentor Score calon penyewa sebelum menyetujui booking."</p></div></article>
+        <article class="review"><b class="avatar">MS</b><div><strong>Maia Savana</strong><small>Mahasiswa / Mitra Validasi</small><p>"Pakai KTM langsung dapat diskon 10%! Ambil motor di gerbang UB cepat banget karena checklist serah terima digital dan deposit escrow langsung balik utuh pas selesai."</p></div></article>
+      </div>
+      <div><p class="eyebrow align-left">Pusat Bantuan</p><h2 class="align-left">FAQ</h2>
+        <details><summary>Bagaimana jika saya mengembalikan terlambat?</summary><p>Hubungi mitra melalui kontak di aplikasi. Biaya keterlambatan mengikuti ketentuan sewa yang disepakati.</p></details>
+        <details><summary>Bagaimana cara melakukan pembayaran?</summary><p>Pembayaran dapat dilakukan melalui metode yang tersedia dan ditahan sementara oleh sistem Escrow.</p></details>
+        <details><summary>Bagaimana proses verifikasi akun?</summary><p>Isi data akun, unggah dokumen yang diminta, lalu tunggu pemeriksaan verifikasi.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><h3>RentGo</h3><p>Marketplace C2C persewaan mobil dan motor terpercaya di Kota Malang dengan integrasi GPS Real-Time, Geofencing, dan sistem pembayaran Escrow.</p><p>♧ Jl. Borobudur No. 35, Lowokwaru, Kota Malang, Jawa Timur</p></div>
+    <div><h4>Navigasi Cepat</h4><a href="#cari">Katalog Mobil &amp; Motor</a><a href="login.html">Verifikasi &amp; Diskon</a><a href="#bantuan">Syarat &amp; Ketentuan Escrow</a><a href="#bantuan">Kebijakan Privasi &amp; FAQ</a></div>
+    <div><h4>Hubungi Kami</h4><p>☏ WhatsApp 24/7: +62 812-3456-7890</p><p>✉ Rentgo.id</p><p>♧ Emergency GPS Cut-Off: 1234-567</p></div>
+    <div><h4>Dukungan Pembayaran</h4><div class="payment-logos"><b>BCA</b><b>Mandiri</b><b>QRIS</b><b>Gopay</b><b>OVO</b></div><p>Seluruh transaksi diproses melalui gateway terenkripsi dengan jaminan rekening penampung (escrow).</p></div>
+  </div>
+  <small>2026 RentGo Indonesia (Malang C2C Mobility). Seluruh hak cipta dilindungi.</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

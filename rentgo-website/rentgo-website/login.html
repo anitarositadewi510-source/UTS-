@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk / Daftar — RentGo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-body">
+<header class="site-header">
+  <a class="brand" href="index.html"><span>RentGo</span><small>Malang Smart Rental</small></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="mainNav">
+    <a href="index.html">Beranda</a><a href="index.html#cari">Cari Kendaraan</a><a href="index.html#tentang">Tentang kami</a><a href="index.html#bantuan">Bantuan</a>
+    <a class="nav-outline" href="#register">Daftar Mitra</a><a href="#register">Masuk</a><a class="nav-login active" href="#register">Login</a>
+  </nav>
+</header>
+
+<main class="auth-main">
+  <section class="auth-card" id="stepOne">
+    <div class="card-heading">1. Form Pendaftaran &amp; Login</div>
+    <form id="accountForm" class="auth-content">
+      <h3>Masuk / Daftar Akun RentGo</h3>
+      <label>Email / Nomor WhatsApp<input id="email" type="text" placeholder="contoh@email.com / 08xxxxxxxxxx" required></label>
+      <label>Kata Sandi<div class="password-wrap"><input id="password" type="password" placeholder="Masukkan kata sandi" minlength="4" required><button type="button" class="eye-btn" id="togglePassword" aria-label="Tampilkan kata sandi">◉</button></div></label>
+      <div class="student-panel">
+        <label class="check-label"><input id="studentCheck" type="checkbox" checked> Saya adalah Mahasiswa Aktif (Klaim Diskon)</label>
+        <div class="student-fields" id="studentFields">
+          <label>Perguruan Tinggi<input id="campus" type="text" value="Universitas Widya Gama"></label>
+          <label>NIM (Nomor Identitas Mahasiswa)<input id="nim" type="text" placeholder="Masukkan NIM"></label>
+        </div>
+      </div>
+      <button class="primary-btn wide-btn" type="submit">Lanjut ke Verifikasi Identitas &nbsp; →→</button>
+      <p class="inline-message" id="accountMessage" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="auth-card hidden" id="stepTwo">
+    <div class="card-heading">2. Verifikasi 3 Langkah</div>
+    <div class="auth-content verify-content">
+      <h3>Form Verifikasi e-KYC Otorisasi</h3>
+      <p class="subheading">Diperlukan untuk keamanan pengoperasian unit kendaraan.</p>
+      <div class="upload-grid">
+        <label class="upload-box"><input type="file" accept="image/*,.pdf" data-doc="ktp"><span class="upload-icon">⊞</span><strong>Unggah Foto KTP</strong><small>Pastikan bingkai terdeteksi otomatis pas</small><em class="file-name">Pilih file KTP</em></label>
+        <label class="upload-box"><input type="file" accept="image/*,.pdf" data-doc="sim"><span class="upload-icon">⊞</span><strong>Unggah SIM A / C</strong><small>Harus SIM yang masih aktif</small><em class="file-name">Pilih file SIM</em></label>
+        <label class="upload-box"><input type="file" accept="image/*,.pdf" data-doc="ktm"><span class="upload-icon">⊞</span><strong>Unggah KTM</strong><small>Untuk validasi diskon mahasiswa</small><em class="file-name">Pilih file KTM</em></label>
+        <label class="upload-box"><input type="file" accept="image/*" data-doc="selfie"><span class="upload-icon">⊞</span><strong>Liveness Test/Selfie KTP</strong><small>Verifikasi biometrik</small><em class="file-name">Pilih file selfie</em></label>
+      </div>
+      <div class="button-row"><button class="secondary-btn" id="backToAccount" type="button">Kembali</button><button class="primary-btn" id="finishVerification" type="button">Selesai</button></div>
+      <p class="inline-message" id="uploadMessage" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="auth-card hidden" id="stepThree">
+    <div class="card-heading">3. Verifikasi Berhasil</div>
+    <div class="auth-content success-content">
+      <div class="success-mark">✓</div>
+      <h2>Verifikasi Berhasil!</h2>
+      <p class="success-lead">Dokumen kamu berhasil diunggah dan proses verifikasi simulasi telah selesai.</p>
+      <div class="uploaded-list" id="uploadedList"></div>
+      <div class="verified-status"><span>✓</span><div><strong>Status Verifikasi Sistem: TERVERIFIKASI</strong><small>e-KYC selesai dalam 12 detik. Akun Anda siap untuk proses sewa.</small></div></div>
+      <button class="primary-btn wide-btn" id="goCatalog" type="button">Lanjut Cari Katalog</button>
+      <p class="inline-message" id="successMessage" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><h3>RentGo</h3><p>Marketplace C2C persewaan mobil dan motor terpercaya di Kota Malang dengan integrasi GPS Real-Time, Geofencing, dan sistem pembayaran Escrow.</p><p>♧ Jl. Borobudur No. 35, Lowokwaru, Kota Malang, Jawa Timur</p></div>
+    <div><h4>Navigasi Cepat</h4><a href="index.html#cari">Katalog Mobil &amp; Motor</a><a href="#stepTwo">Verifikasi &amp; Diskon</a><a href="index.html#bantuan">Syarat &amp; Ketentuan Escrow</a><a href="index.html#bantuan">Kebijakan Privasi &amp; FAQ</a></div>
+    <div><h4>Hubungi Kami</h4><p>☏ WhatsApp 24/7: +62 812-3456-7890</p><p>✉ Rentgo.id</p><p>♧ Emergency GPS Cut-Off: 1234-567</p></div>
+    <div><h4>Dukungan Pembayaran</h4><div class="payment-logos"><b>BCA</b><b>Mandiri</b><b>QRIS</b><b>Gopay</b><b>OVO</b></div><p>Seluruh transaksi diproses melalui gateway terenkripsi dengan jaminan rekening penampung (escrow).</p></div>
+  </div>
+  <small>2026 RentGo Indonesia (Malang C2C Mobility). Seluruh hak cipta dilindungi.</small>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
